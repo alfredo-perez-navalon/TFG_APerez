@@ -244,4 +244,4 @@ Este proyecto es un Trabajo Fin de Grado académico. Los datasets utilizados son
 ## Contacto
 
 Alfredo Pérez Navalón — Universidad Francisco de Vitoria  
-[pereznavalionalfredo@gmail.com](mailto:pereznavalionalfredo@gmail.com)
+[pereznavalonalfredo@gmail.com](mailto:pereznavalonalfredo@gmail.com)
